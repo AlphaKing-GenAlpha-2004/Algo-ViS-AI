@@ -1,0 +1,5 @@
+{
+  "name": "LogicLens AI",
+  "description": "Interactive AI algorithm visualizer for Minimax, Alpha-Beta and Graph Coloring problems.",
+  "requestFramePermissions": []
+}
